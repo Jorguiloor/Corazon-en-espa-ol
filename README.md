@@ -4,6 +4,8 @@
 > Este repositorio es una **versión modificada y traducida al español** del proyecto original **[heart-ekg-simulator](https://github.com/gelato1337/heart-ekg-simulator)** creado por **[gelato1337](https://github.com/gelato1337)**.  
 > La modificación tiene como único propósito traducir la interfaz, los controles, las etiquetas y las descripciones clínicas para facilitar su comprensión y uso educativo en idioma español.
 
+**Versión en español:** https://jorguiloor.github.io/Corazon-en-espa-ol/
+
 **Versión original en vivo (en inglés):** https://gelato1337.github.io/heart-ekg-simulator/
 
 ---

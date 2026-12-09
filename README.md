@@ -17,8 +17,11 @@ Aplicación didáctica de un solo archivo que funciona directamente en el navega
 ## Características
 
 - **14 condiciones y ritmos cardíacos:** ritmo sinusal normal, bradicardia sinusal, taquicardia sinusal, fibrilación auricular, extrasístoles ventriculares (EV / CVP), taquicardia ventricular, fibrilación ventricular, bloqueo AV completo (3.er grado), bloqueo de rama izquierda (BRIHH), bloqueo de rama derecha (BRDHH), SCACEST anterior (oclusión de DA), SCACEST inferior (oclusión de CD), hiperpotasemia y asistolia.
+
 - **Dos modelos cardíacos:** anatómico realista (BodyParts3D) o esquemático de 4 cavidades.
+
 - **Controles limpios:** el encabezado muestra la condición, pausa/reproducción y velocidad; el menú **☰ Opciones** agrupa la vista, el modelo cardíaco, los colores de cavidades, el desplazamiento temporal y los interruptores de capas (corazón, vasos, rayos X, conducción, dipolo, torso, electrodos, dirección y cableado de derivaciones, extremidades, precordiales, nombres de cavidades y etiquetas).
+
 - **Cámara «Ver desde esta derivación»** y desplazamiento libre hacia atrás y adelante sobre los últimos 30 segundos de la tira de ritmo.
 
 ## Uso
